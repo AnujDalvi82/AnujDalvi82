@@ -1,137 +1,136 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=250&section=header&text=Hi%20there,%20I'm%20Anuj%20Dalvi!%20👋&fontSize=50&fontAlignY=35&animation=twinkling&desc=Machine%20Learning%20Engineer%20%7C%20Data%20Scientist%20%7C%20AI%20Researcher&descAlignY=55&descSize=20" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=240&section=header&text=Hi%2C%20I%27m%20Anuj%20Dalvi&fontSize=52&fontAlignY=35&animation=twinkling&desc=Full%20Stack%20AI%20Developer%20%7C%20ML%20Engineer&descAlignY=58&descSize=20" width="100%" />
 </div>
 
-<br>
-
-<h2 align="center">Architecting Intelligent Systems to Solve Complex Real-World Problems</h2>
+<pre align="center">
+    ___    _   ____  __    __   ____  ___    __ _    ______
+   /   |  / | / / / / /   / /  / __ \/   |  / /| |  / /  _/
+  / /| | /  |/ / / / /_  / /  / / / / /| | / / | | / // /
+ / ___ |/ /|  / /_/ / /_/ /  / /_/ / ___ |/ /__| |/ // /
+/_/  |_/_/ |_/\____/\____/  /_____/_/  |_/_____/___/___/
+</pre>
 
 <p align="center">
-  <a href="https://github.com/AnujDalvi82">
-    <img src="https://komarev.com/ghpvc/?username=AnujDalvi82&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile Views" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/anuj-dalvi-7a2b6b2b8">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Profile" />
-  </a>
+  <a href="https://github.com/AnujDalvi82"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=680&lines=Machine+Learning+Engineer;Full+Stack+AI+Developer;Building+production+GenAI+systems;Evaluation+%C2%B7+RAG+%C2%B7+Agents;Learning+Quantum+Computing+%26+QML" alt="Typing SVG" /></a>
 </p>
 
-<br>
+<p align="center">
+  <img src="assets/ascii-terminal.svg" alt="Animated ASCII terminal" width="900" />
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/anuj-dalvi-7a2b6b2b8"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <img src="https://img.shields.io/badge/Location-Navi%20Mumbai%2C%20India-0e75b6?style=for-the-badge" alt="Navi Mumbai, India" />
+  <img src="https://komarev.com/ghpvc/?username=AnujDalvi82&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile views" />
+</p>
 
 ---
 
-<br>
+## About me
 
-## 👨‍💻 About Me
+- 🎓 BTech in Artificial Intelligence & Machine Learning — CSMU, Panvel · Expected Jun 2027
+- 💼 **Full Stack AI Engineer, That Freelancer** — Jun 2026 – Present
+- 🚀 **Co-Founder, NCP — No Code Productions** — Feb 2026 – Present
+- 🤖 Building production GenAI: agent evaluation, cited RAG, and voice / WhatsApp agents
+- 🧠 Learning in depth, in order: NLP → RNN → self-attention → transformers → GenAI
+- ⚛️ Learning quantum computing and QML through IBM Quantum / Cognitive Class
+- ⌨️ Terminal workflow: Neovim + Ghostty on macOS
 
-I am a deeply passionate **Machine Learning Engineer & Data Scientist** dedicated to developing robust, production-ready AI pipelines. My work bridges the gap between theoretical data science and highly specialized industry applications—from optimizing Apple Silicon memory bottlenecks for Computer Vision models to engineering massive multidimensional OLAP data cubes for statistical analysis.
-
-Currently, I am actively **preparing to publish advanced research papers** focusing on the intersection of deep learning and crucial real-world domains like Medical Diagnostics (One Health) and Aerospace Prognostics.
-
-- 🔬 **Current Focus:** Deep Learning architectures (LSTM, YOLOv8), Predictive Maintenance, Healthcare AI, and Academic Research.
-- ⌨️ **Workflow:** I am an absolute fanatic for terminal-based workflows. I write my code entirely in **Neovim** and rely heavily on native Bash tooling for maximum efficiency and speed!
-- 🚀 **Philosophy:** Code should not just be accurate—it should be scalable, mathematically rigorous, and elegantly deployed.
-
-<br>
+> If it is not measured, it is not shipped.
 
 ---
 
-<br>
+## Now building
 
-## 🛠️ Languages & Tech Stack
+| Project | What it proves |
+|---|---|
+| **Agent Evaluation Harness** | Golden datasets, rubric grading, LLM-as-judge calibrated against human labels, CI regression gates |
+| **Production RAG for Engineering Documents** | Hybrid search, reranking, citations only, refusal when the answer is not in the documents |
+| **Voice / WhatsApp AI Receptionist** | Tool calling, booking, human handoff, cost per conversation |
 
-### Languages
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white" /> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" /> <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white" />
-
-### AI & Data Science
-<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" /> <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" /> <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" /> <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" />
-
-### Engineering & Deployment
-<img src="https://img.shields.io/badge/Neovim-57A143?style=for-the-badge&logo=neovim&logoColor=white" /> <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" /> <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white" /> <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" /> <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" /> <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-
-<br>
+Each ships with a live deployment, API, Docker, CI, logging, and measured results in the README.
 
 ---
 
-<br>
+## Featured projects
 
-## 🗺️ Project Engineering Roadmap
+### QUBOB — Quantum-inspired microservice placement
+Maps Kubernetes scheduling onto a QUBO Hamiltonian, solved with a Quantum-Inspired Evolutionary Algorithm on classical hardware. 228 tests passing; 99.6% cost/latency reduction on a 20-service example, solved in 0.242 s.
 
-<br>
+`Python · QUBO · Optimisation` — [Code](https://github.com/AnujDalvi82/ibm-bob-qubob)
 
-<h3>📍 Milestone 1: Aerospace Predictive Maintenance (NASA)</h3>
-<p>
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" /> <img src="https://img.shields.io/badge/LSTM-Deep%20Learning-8A2BE2?style=flat-square" /> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
-</p>
-<p style="font-size: 16px;">
-  Developed a production-ready neural network utilizing Long Short-Term Memory (LSTM) to predict the Remaining Useful Life (RUL) of turbofan engines using massive NASA CMAPSS telemetry datasets.
-</p>
-<p>
-  🔗 <a href="https://huggingface.co/spaces/anujjj321/CMAPSS_Time_Series_evalutation"><b>View Live Dashboard</b></a> &nbsp;&nbsp;|&nbsp;&nbsp; 🔗 <a href="https://github.com/AnujDalvi82/Time-series-implementation-NASA"><b>Source Code</b></a>
-</p>
+### NASA CMAPSS — Predictive maintenance
+LSTM model predicting Remaining Useful Life of turbofan engines from NASA CMAPSS telemetry, served through FastAPI with a live dashboard.
 
-<br>
+`Python · LSTM · FastAPI` — [Live demo](https://huggingface.co/spaces/anujjj321/CMAPSS_Time_Series_evalutation) · [Code](https://github.com/AnujDalvi82/Time-series-implementation-NASA)
 
-<h3>📍 Milestone 2: One Health MDR Diagnostics</h3>
-<p>
-  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white" /> <img src="https://img.shields.io/badge/Random%20Forest-Machine%20Learning-FF69B4?style=flat-square" /> <img src="https://img.shields.io/badge/Gradio-FF0000?style=flat-square" />
-</p>
-<p style="font-size: 16px;">
-  An advanced Machine Learning triage model bridging data science and clinical microbiology to predict invisible Multi-Drug Resistant E. coli infections from raw patient medical history.
-</p>
-<p>
-  🔗 <a href="https://huggingface.co/spaces/anujjj321/One-Health-MDR"><b>View Live Dashboard</b></a> &nbsp;&nbsp;|&nbsp;&nbsp; 🔗 <a href="https://github.com/AnujDalvi82/One-Health-Multi-Drug-Resistance-MDR-Analysis"><b>Source Code</b></a>
-</p>
+### One Health — Multi-Drug Resistance analysis
+ML triage model predicting Multi-Drug Resistant *E. coli*, built for honest recall over headline accuracy.
 
-<br>
+`Python · Random Forest · Scikit-learn` — [Code](https://github.com/AnujDalvi82/One-Health-Multi-Drug-Resistance-MDR-Analysis)
 
-<h3>📍 Milestone 3: Malaria Cell Detection</h3>
-<p>
-  <img src="https://img.shields.io/badge/Computer%20Vision-YOLOv8-00FFFF?style=flat-square&logoColor=black" /> <img src="https://img.shields.io/badge/Apple%20Silicon-MPS%20Optimization-FFFFFF?style=flat-square&logo=apple&logoColor=black" />
-</p>
-<p style="font-size: 16px;">
-  A state-of-the-art object detection pipeline designed to rapidly identify and classify Malaria-infected cells directly from microscopic blood smear imagery, featuring custom Apple Silicon memory optimizations.
-</p>
-<p>
-  🔗 <a href="https://huggingface.co/spaces/anujjj321/malaria_classifier_api"><b>View Live Dashboard</b></a> &nbsp;&nbsp;|&nbsp;&nbsp; 🔗 <a href="https://github.com/AnujDalvi82/Malaria-Detection"><b>Source Code</b></a>
-</p>
+### Malaria Detection
+YOLOv8 computer vision detecting malaria-infected cells in blood smear images.
 
-<br>
+`Python · YOLOv8 · Computer Vision` — [Code](https://github.com/AnujDalvi82/Malaria-Detection)
 
-<h3>📍 Milestone 4: ContextLens RAG System</h3>
-<p>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" /> <img src="https://img.shields.io/badge/Chrome%20Extension-API-4285F4?style=flat-square&logo=googlechrome&logoColor=white" />
-</p>
-<p style="font-size: 16px;">
-  An intelligent browser extension utilizing advanced DOM parsing and hover-based triggers to provide instant, contextual AI-driven insights directly on any web page.
-</p>
-<p>
-  🔗 <a href="https://github.com/AnujDalvi82/ContextLens"><b>Source Code</b></a>
-</p>
+### Skill-Bee — Adaptive learning platform
+**Top 15, IBM National Hackathon — 11–13 Sep 2026, Coimbatore.** ML Engineer on a closed-loop adaptive learning platform: ability estimation, knowledge modelling, adaptive sequencing.
 
-<br>
+`Next.js · FastAPI · IBM watsonx.ai` — [Code](https://github.com/Lavieee1317/Skill-Bee)
 
 ---
 
-<br>
+## Tech stack
 
-## 📊 Analytics Dashboard
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
+![Qiskit](https://img.shields.io/badge/Qiskit-6929C4?style=for-the-badge&logo=qiskit&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Neovim](https://img.shields.io/badge/Neovim-57A143?style=for-the-badge&logo=neovim&logoColor=white)
+
+---
+
+## GitHub stats
+
+<!-- cool-readme:start -->
+<!-- Cards by github-cool-readme: https://github.com/pedrocatalao/github-cool-readme -->
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AnujDalvi82/AnujDalvi82/cards/about-dark.svg">
+  <img src="https://raw.githubusercontent.com/AnujDalvi82/AnujDalvi82/cards/about-light.svg" width="400" alt="About">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AnujDalvi82/AnujDalvi82/cards/summary-dark.svg">
+  <img src="https://raw.githubusercontent.com/AnujDalvi82/AnujDalvi82/cards/summary-light.svg" width="400" alt="GitHub stats">
+</picture>
+</p>
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AnujDalvi82/AnujDalvi82/cards/languages-dark.svg">
+  <img src="https://raw.githubusercontent.com/AnujDalvi82/AnujDalvi82/cards/languages-light.svg" width="400" alt="Most used languages">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AnujDalvi82/AnujDalvi82/cards/streaks-dark.svg">
+  <img src="https://raw.githubusercontent.com/AnujDalvi82/AnujDalvi82/cards/streaks-light.svg" width="400" alt="Streaks">
+</picture>
+</p>
+<!-- cool-readme:end -->
+
+<!-- Contribution snake: generated by a GitHub Action into the output branch.
+<p align="center">
+  <img src="https://github.com/AnujDalvi82/AnujDalvi82/blob/output/github-contribution-grid-snake.svg" alt="Contribution snake animation" />
+</p>
+-->
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/anuj-dalvi-7a2b6b2b8">Let's connect on LinkedIn</a> · <a href="https://github.com/AnujDalvi82">github.com/AnujDalvi82</a>
+</p>
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=AnujDalvi82&show_icons=true&theme=dark&hide_border=true&count_private=true" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AnujDalvi82&layout=compact&theme=dark&hide_border=true" width="48%" />
-</div>
-
-<br><br>
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=AnujDalvi82&theme=dark&hide_border=true" width="100%" style="max-width: 800px;" />
-</div>
-
-<br>
-
----
-
-<div align="center">
-  <i>Let's connect and push the boundaries of AI research!</i>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer" width="100%" />
 </div>
