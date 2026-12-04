@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="260" viewBox="0 0 900 260" role="img" aria-label="Animated ASCII terminal">
+  <style>
+    .bg { fill: #0d1117; }
+    .bar { fill: #161b22; }
+    .dot1 { fill: #ff5f56; } .dot2 { fill: #ffbd2e; } .dot3 { fill: #27c93f; }
+    text { font-family: "Fira Code", Consolas, monospace; font-size: 19px; fill: #58a6ff; white-space: pre; }
+    .green { fill: #3fb950; } .dim { fill: #8b949e; } .white { fill: #e6edf3; }
+    .frame { opacity: 0; animation: cycle 12s infinite; }
+    .f1 { animation-delay: 0s; } .f2 { animation-delay: 3s; }
+    .f3 { animation-delay: 6s; } .f4 { animation-delay: 9s; }
+    @keyframes cycle {
+      0% { opacity: 0; } 4% { opacity: 1; } 21% { opacity: 1; }
+      25% { opacity: 0; } 100% { opacity: 0; }
+    }
+    .cursor { animation: blink 1s steps(1) infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+  </style>
+  <rect class="bg" width="900" height="260" rx="14"/>
+  <rect class="bar" width="900" height="42" rx="14"/>
+  <circle class="dot1" cx="28" cy="21" r="8"/><circle class="dot2" cx="56" cy="21" r="8"/><circle class="dot3" cx="84" cy="21" r="8"/>
+  <text x="120" y="28" class="dim" font-size="15">anuj@github: ~/production-ai</text>
+
+  <g class="frame f1">
+    <text x="36" y="92" class="green">$ whoami</text>
+    <text x="36" y="128" class="white">Anuj Dalvi — Full Stack AI Developer | ML Engineer</text>
+    <text x="36" y="164" class="dim">Navi Mumbai, India · BTech AI &amp; ML, expected Jun 2027</text>
+    <text x="36" y="216" class="green">$ <tspan class="cursor">▊</tspan></text>
+  </g>
+  <g class="frame f2">
+    <text x="36" y="92" class="green">$ ./build --production</text>
+    <text x="36" y="128" class="white">[██████░░░░]  agent evaluation harness</text>
+    <text x="36" y="164" class="white">[████░░░░░░]  production RAG, cited answers only</text>
+    <text x="36" y="200" class="dim">tests · Docker · CI · logging · measured results</text>
+  </g>
+  <g class="frame f3">
+    <text x="36" y="92" class="green">$ cat learning-ladder.txt</text>
+    <text x="36" y="128" class="white">NLP → RNN → self-attention → transformers → GenAI</text>
+    <text x="36" y="164" class="dim">small projects, in depth, from first principles</text>
+    <text x="36" y="216" class="green">$ <tspan class="cursor">▊</tspan></text>
+  </g>
+  <g class="frame f4">
+    <text x="36" y="92" class="green">$ ./evaluate --honest</text>
+    <text x="36" y="128" class="white">accuracy · hallucination · latency · cost</text>
+    <text x="36" y="164" class="dim">if it is not measured, it is not shipped</text>
+    <text x="36" y="216" class="green">$ <tspan class="cursor">▊</tspan></text>
+  </g>
+</svg>
